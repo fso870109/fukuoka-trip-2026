@@ -1,0 +1,87 @@
+{
+  "airport": {
+    "lat": 33.585158,
+    "lon": 130.444187,
+    "src": "Yahoo Maps place 福岡空港国際線旅客ターミナルビル toLat/toLon"
+  },
+  "subway": {
+    "lat": 33.597323,
+    "lon": 130.448182,
+    "src": "Nominatim OSM: 福岡空港駅"
+  },
+  "lang": {
+    "lat": 33.584435,
+    "lon": 130.421341,
+    "src": "GSI AddressSearch: 福岡市博多区博多駅南1-12-11"
+  },
+  "vista": {
+    "lat": 33.595413,
+    "lon": 130.408325,
+    "src": "GSI AddressSearch: 福岡市博多区上川端町14-28"
+  },
+  "ninehours": {
+    "lat": 33.595295,
+    "lon": 130.405487,
+    "src": "GSI AddressSearch: 福岡市博多区下川端町3-1（博多リバレイン）"
+  },
+  "canal": {
+    "lat": 33.589672,
+    "lon": 130.411141,
+    "src": "Nominatim OSM: キャナルシティ博多"
+  },
+  "tenjin": {
+    "lat": 33.590965,
+    "lon": 130.399051,
+    "src": "Photon: Tenjin Station Fukuoka"
+  },
+  "nishitetsu": {
+    "lat": 33.589255,
+    "lon": 130.399422,
+    "src": "Nominatim OSM: 西鉄福岡（天神）駅"
+  },
+  "yatai": {
+    "lat": 33.590271,
+    "lon": 130.408448,
+    "src": "Nominatim OSM: 屋台 中洲一丁目"
+  },
+  "ichiran": {
+    "lat": 33.593231,
+    "lon": 130.404648,
+    "src": "GSI AddressSearch: 福岡市博多区中洲5-3-2"
+  },
+  "shinshin": {
+    "lat": 33.592766,
+    "lon": 130.396851,
+    "src": "GSI AddressSearch: 福岡市中央区天神3-2-19"
+  },
+  "issou": {
+    "lat": 33.591728,
+    "lon": 130.408249,
+    "src": "GSI AddressSearch: 福岡市博多区中洲2-6-6"
+  },
+  "kushida": {
+    "lat": 33.593357,
+    "lon": 130.411011,
+    "src": "GSI AddressSearch: 福岡市博多区上川端町1-41"
+  },
+  "ohori": {
+    "lat": 33.586121,
+    "lon": 130.376361,
+    "src": "Nominatim OSM: 大濠公園"
+  },
+  "dazaifu": {
+    "lat": 33.521496,
+    "lon": 130.535431,
+    "src": "GSI AddressSearch: 太宰府市宰府4-7-1"
+  },
+  "yasutake": {
+    "lat": 33.519358,
+    "lon": 130.532767,
+    "src": "Nominatim OSM: 梅ヶ枝餅 やす武"
+  },
+  "hakata": {
+    "lat": 33.590041,
+    "lon": 130.419903,
+    "src": "Nominatim OSM: 博多駅"
+  }
+}
