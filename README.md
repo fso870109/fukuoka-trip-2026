@@ -4,5 +4,5 @@
 
 此站設有 `noindex`，只給自己看。機票與住宿都尚未預訂，頁上數字是出發當天查到的參考價。
 
-- 網站：（部署後補上 Render 網址）
-- GitHub Pages 鏡像：（部署後補上）
+- 網站：https://fukuoka-trip-2026.onrender.com
+- GitHub Pages 鏡像：https://fso870109.github.io/fukuoka-trip-2026/
