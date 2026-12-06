@@ -14,13 +14,6 @@
     "url": "https://commons.wikimedia.org/wiki/File%3ACanal_City_in_Hakata%2C_Fukuoka_20140104.jpg"
   },
   {
-    "file": "d2-dazaifu.jpg",
-    "caption": "File:Dazaifu Tenmangu-46.jpg",
-    "artist": "Immanuelle",
-    "license": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File%3ADazaifu_Tenmangu-46.jpg"
-  },
-  {
     "file": "p-airport.jpg",
     "caption": "File:Fukuoka Airport international terminal.jpg",
     "artist": "Muyo",
@@ -84,27 +77,6 @@
     "url": "https://commons.wikimedia.org/wiki/File%3AKushida_Shrine_the_Kushida_hall_and_the_office_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20231204.jpg"
   },
   {
-    "file": "p-dazaifu.jpg",
-    "caption": "File:20100719 Dazaifu Tenmangu Shrine 3328.jpg",
-    "artist": "Jakub Hałun",
-    "license": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File%3A20100719_Dazaifu_Tenmangu_Shrine_3328.jpg"
-  },
-  {
-    "file": "p-mochi.jpg",
-    "caption": "File:梅ヶ枝餅と抹茶.JPG",
-    "artist": "KCyamazaki",
-    "license": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File%3A%E6%A2%85%E3%83%B6%E6%9E%9D%E9%A4%85%E3%81%A8%E6%8A%B9%E8%8C%B6.JPG"
-  },
-  {
-    "file": "p-ohori.jpg",
-    "caption": "File:Ōhori Park Loop Path The promenade Ōhorikōen Chūō-ku Fukuoka 20260611 161535.jpg",
-    "artist": "Hirho",
-    "license": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File%3A%C5%8Chori_Park_Loop_Path_The_promenade_%C5%8Chorik%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_20260611_161535.jpg"
-  },
-  {
     "file": "p-hakata.jpg",
     "caption": "File:Hakata Station 20180306.jpg",
     "artist": "そらみみ",
@@ -124,5 +96,33 @@
     "artist": "Hotel Vista Fukuoka Nakasu-Kawabata",
     "license": "官方網站圖片，僅供自己看行程用",
     "url": "https://fukuoka-nakasukawabata.hotel-vista.jp/"
+  },
+  {
+    "file": "p-tochoji.jpg",
+    "caption": "File:Tōchō-ji Gojū-no-tō and Daishi-dō 2-4 Gokushomachi Hakata-ku Fukuoka 20240125.jpg",
+    "artist": "Hirho",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3AT%C5%8Dch%C5%8D-ji_Goj%C5%AB-no-t%C5%8D_and_Daishi-d%C5%8D_2-4_Gokushomachi_Hakata-ku_Fukuoka_20240125.jpg"
+  },
+  {
+    "file": "p-tenchika.jpg",
+    "caption": "File:Tenjin Chikagai the information square of the 3rd block Tenjin 2-chōme Chūō-ku Fukuoka 20231114.jpg",
+    "artist": "Hirho",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3ATenjin_Chikagai_the_information_square_of_the_3rd_block_Tenjin_2-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_20231114.jpg"
+  },
+  {
+    "file": "p-kawabata.jpg",
+    "caption": "File:Kawabata Shopping Arcade SE from the middle of Kawabata Chūō Shōtengai Kami-kawabatamachi Hakata-ku Fukuoka 20231123.jpg",
+    "artist": "Hirho",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3AKawabata_Shopping_Arcade_SE_from_the_middle_of_Kawabata_Ch%C5%AB%C5%8D_Sh%C5%8Dtengai_Kami-kawabatamachi_Hakata-ku_Fukuoka_20231123.jpg"
+  },
+  {
+    "file": "d2-kushida.jpg",
+    "caption": "File:Kushida Shrine the Kushida hall and the office 1-41 Kami-kawabatamachi Hakata-ku Fukuoka 20231204.jpg",
+    "artist": "Hirho",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3AKushida_Shrine_the_Kushida_hall_and_the_office_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20231204.jpg"
   }
 ]

@@ -64,24 +64,24 @@
     "lon": 130.411011,
     "src": "GSI AddressSearch: 福岡市博多区上川端町1-41"
   },
-  "ohori": {
-    "lat": 33.586121,
-    "lon": 130.376361,
-    "src": "Nominatim OSM: 大濠公園"
-  },
-  "dazaifu": {
-    "lat": 33.521496,
-    "lon": 130.535431,
-    "src": "GSI AddressSearch: 太宰府市宰府4-7-1"
-  },
-  "yasutake": {
-    "lat": 33.519358,
-    "lon": 130.532767,
-    "src": "Nominatim OSM: 梅ヶ枝餅 やす武"
-  },
   "hakata": {
     "lat": 33.590041,
     "lon": 130.419903,
     "src": "Nominatim OSM: 博多駅"
+  },
+  "tochoji": {
+    "lat": 33.595232,
+    "lon": 130.413869,
+    "src": "Nominatim OSM: 東長寺 御供所町"
+  },
+  "tenchika": {
+    "lat": 33.589644,
+    "lon": 130.399704,
+    "src": "Nominatim OSM: 天神地下街"
+  },
+  "kawabata": {
+    "lat": 33.5935,
+    "lon": 130.4092,
+    "src": "估算：櫛田神社西側的川端通商店街（有頂商店街），座標依神社與中洲之間微幅偏移"
   }
 }
