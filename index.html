@@ -1169,7 +1169,7 @@ a { color: var(--blue); }
         <section class="cost-card" id="cost-card" aria-label="費用估算">
           <h2>費用估算（2 人合計）</h2>
           <p class="cost-total">約 NT$24,300–26,100</p>
-          <p>機票住宿都還沒訂。下面用 2026/12/07 查到的參考價加總，實際結帳會變。標了「估算」的項目不是報價。</p>
+          <p>未含自選的中洲クルーズ。若兩人要搭遊船，再加約 NT$624，合計約 NT$24,900–26,700。機票住宿都還沒訂。下面用 2026/12/07 查到的參考價加總，實際結帳會變。標了「估算」的項目不是報價。</p>
           <table>
             <thead><tr><th>項目</th><th>金額（2 人）</th></tr></thead>
             <tbody>
@@ -1180,16 +1180,17 @@ a { color: var(--blue); }
               <tr><td>餐食（估算）</td><td>約 NT$2,000–3,200</td></tr>
               <tr><td>交通（估算；地鐵、置物櫃）</td><td>約 NT$500–1,000</td></tr>
               <tr><td>景點（神社免費；大佛多寫免費）</td><td>NT$0 起</td></tr>
+              <tr><td>中洲クルーズ（自選，未列入合計）</td><td>約 NT$624</td></tr>
             </tbody>
           </table>
-          <p class="note">匯率：臺灣銀行 2026/12/07 即期賣出（牌價時間約 04:45 台北時間）1 美元＝33.07 元新台幣、1 日圓＝0.2080 元。THE LANG 先前搜尋約 NT$1,846，今天じゃらん等顯示約 ¥9,600（約 NT$1,997），另加住宿稅 ¥400／兩人（約 NT$83）。Vista 約 NT$3,167 來自稍早的酒店搜尋。nine hours 膠囊旅館先前約 NT$1,119，人數與分區請再確認，未列入合計。第二天都在博多、中洲、天神一帶走路或一兩站地鐵可到，沒排遠程，交通估算也比較低。餐食與交通是估算。伴手禮另計。明細與未核對項目見「實用資訊」。</p>
+          <p class="note">匯率：臺灣銀行 2026/12/07 即期賣出（牌價時間約 04:45 台北時間）1 美元＝33.07 元新台幣、1 日圓＝0.2080 元。THE LANG 先前搜尋約 NT$1,846，今天じゃらん等顯示約 ¥9,600（約 NT$1,997），另加住宿稅 ¥400／兩人（約 NT$83）。Vista 約 NT$3,167 來自稍早的酒店搜尋。nine hours 膠囊旅館先前約 NT$1,119，人數與分區請再確認，未列入合計。第二天都在博多、中洲、天神一帶走路或一兩站地鐵可到，沒排遠程，交通估算也比較低。餐食與交通是估算。伴手禮與あまおう另計。中洲クルーズ是自選，兩人 ¥3,000（約 NT$624），未列入上方合計；若要搭，合計約 NT$24,900–26,700。明細與未核對項目見「實用資訊」。</p>
         </section>
 
         <div class="overview-map-box">
           <p class="lede">行程地圖：藍線第 1 天、綠線第 2 天。可放大、點圖釘看名稱與 Google 地圖。</p>
           <div class="map-wrap" id="overview-map-wrap">
             <div id="overview-map" class="trip-map trip-map-mini" role="application" aria-label="福岡行程互動地圖"></div>
-            <img class="map-static" src="images/map.png" alt="福岡兩日行程靜態地圖：第1天運河城到中洲，第2天櫛田神社、東長寺與天神地下街再回機場" width="1024" height="1024">
+            <img class="map-static" src="images/map.png" alt="福岡兩日行程靜態地圖：第1天運河城到中洲（含自選遊船），第2天櫛田神社、東長寺與天神地下街再回機場" width="1024" height="1024">
           </div>
           <p class="map-legend"><i style="background:#1677FF"></i>第 1 天　<i style="background:#0F7B4A"></i>第 2 天　<i style="background:#AD4E00"></i>建議住宿　<i style="background:#4A4A4A"></i>機場</p>
         </div>
@@ -1217,6 +1218,10 @@ a { color: var(--blue); }
 
   <div class="toast" id="toast" role="status"></div>
   <div class="overlay" id="overlay"></div>
+  <div class="lightbox" id="outfit-lightbox" role="dialog" aria-modal="true" aria-label="穿搭參考">
+    <button type="button" class="lightbox-close" aria-label="關閉">×</button>
+    <img src="images/outfit.jpg" alt="福岡 12/7 穿搭參考：四組情侶搭配，氣溫 18–23°C，多雲午後有雨、風勢較強。由左到右為都會休閒、日系簡約、機能運動、約會質感，皆帶傘與薄外套或風衣。">
+  </div>
 
   <script src="vendor/leaflet.js"></script>
   <script>
@@ -1395,7 +1400,7 @@ a { color: var(--blue); }
         "time": "20:00",
         "title": "晚餐：一蘭總本店／或一雙",
         "sub": "今晚降雨機率很高，建議先排室內拉麵",
-        "note": "一蘭本社總本店（中洲5-3-2）官方：24 小時，天然豚骨拉麵 ¥1,080、替玉 ¥210；22:00–翌 6:00 收深夜加價。地鐵中洲川端 2 番出口步行約 1 分。售票機收現金、信用卡、交通系 IC、支付寶與微信支付。博多一雙中洲店（中洲2-6-6）官方：19:00–04:30，湯賣完就收，不定休；價位常見資料約 ¥980，未在官網列出，以店內為準。兩家都在中洲，走路可到。",
+        "note": "一蘭本社總本店（中洲5-3-2）官方：24 小時，天然豚骨拉麵 ¥1,080、替玉 ¥210；22:00–翌 6:00 收深夜加價。地鐵中洲川端 2 番出口步行約 1 分。售票機收現金、信用卡、交通系 IC、支付寶與微信支付。博多一雙中洲店（中洲2-6-6）官方：19:00–04:30，湯賣完就收，不定休；價位常見資料約 ¥980，未在官網列出，以店內為準。兩家都在中洲，走路可到。若今晚要搭 20:00 或 20:30 的中洲クルーズ（自選），晚餐請吃快一點；上船處福博であい橋離一蘭很近，走路大約 5 分。20:30 出發要在 20:15 前報到。",
         "icon": "fork",
         "flags": [],
         "photo": "images/p-ichiran.jpg",
@@ -1425,12 +1430,44 @@ a { color: var(--blue); }
         ]
       },
       {
+        "id": "d1207-cruise",
+        "day": "d1207",
+        "time": "20:30",
+        "title": "中洲クルーズ（自選）",
+        "sub": "30 分，大人 ¥1,500；福博であい橋上船，出發前 15 分報到",
+        "note": "這是自選行程，不是一定要搭。官方中洲クルーズ（那珂川水上巴士）約 30 分，大人 ¥1,500，兩人 ¥3,000（約 NT$624）。登船處在福博であい橋（福岡市中央区西中洲6-6），請在出發前 15 分報到。冬季（官方：11 月 1 日～2 月底）夜間班次有 19:00、19:30、20:00、20:30、21:00、21:30；白天從 11:00 起也有班。建議搭 20:00 或 20:30。官方說明：只要不是氣象廳警報級的雨，通常照常開，請自備雨具。小雨有時會加蓋，但仍可能淋到。下雨時景色會比較弱；今晚降雨機率很高，若下很大就不要搭，改去屋台或回酒店。航程也可能因天候、潮汐或河川狀況改線或停航，出發前可看官方本日運航狀況。",
+        "icon": "boat",
+        "flags": [
+          "自選",
+          "雨天景色較弱"
+        ],
+        "photo": "images/p-cruise.jpg",
+        "actions": [
+          {
+            "cls": "map",
+            "href": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%8D%9A%E3%81%A7%E3%81%82%E3%81%84%E6%A9%8B%20%E8%A5%BF%E4%B8%AD%E6%B4%B26-6%20%E4%B8%AD%E6%B4%B2%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA",
+            "label": "福博であい橋（上船處）",
+            "photo": "images/p-cruise.jpg"
+          },
+          {
+            "cls": "link",
+            "href": "https://river-cruise.jp/cruise-guidance/rivercruise/",
+            "label": "遊船導覽（官方）"
+          },
+          {
+            "cls": "link",
+            "href": "https://river-cruise.jp/price-list/",
+            "label": "票價（官方）"
+          }
+        ]
+      },
+      {
         "id": "d1207-8",
         "day": "d1207",
         "time": "21:30",
         "title": "中洲屋台（下雨可能休業）",
         "sub": "多半約 18:00–翌 1:00，不定休，現金為主",
-        "note": "中洲沿那珂川的屋台是福岡夜景代表，但沒有統一公休，遇上大雨或強風常常臨時不開。今天（12/7）預報降雨機率約 97%、雨量約 8.3 mm，請先當備案，不要把晚餐全押在屋台上。若有開，一攤兩人吃喝常要 ¥3,000–5,000，多半只收現金。沒開就在中洲或天神再散步，或早回酒店休息。明天都在博多、櫛田與天神一帶，不必很早出門。",
+        "note": "中洲沿那珂川的屋台是福岡夜景代表，但沒有統一公休，遇上大雨或強風常常臨時不開。今天（12/7）預報降雨機率約 97%、雨量約 8.3 mm，請先當備案，不要把晚餐全押在屋台上。若有開，一攤兩人吃喝常要 ¥3,000–5,000，多半只收現金。沒開就在中洲或天神再散步，或早回酒店休息。明天都在博多、櫛田與天神一帶，不必很早出門。若先去搭遊船，下船後屋台就在附近，可以再過來看看有沒有開。",
         "icon": "fork",
         "flags": [
           "雨天可能休業",
@@ -1590,7 +1627,7 @@ a { color: var(--blue); }
         "time": "10:40",
         "title": "天神地下街逛街＋午餐",
         "sub": "官方：商店 10:00–20:00，餐廳 10:00–21:00；元旦及少數日休館",
-        "note": "今天沒有排遠的行程，改在天神躲雨、吃午餐。博多搭機場線到天神只要兩站、約 5–6 分，出站就連著天神地下街。天神地下街官方：商店 10:00–20:00、餐廳 10:00–21:00，部分店不同；休館為 1 月 1 日及 2 月、8 月各 1 日，今天星期二有開。全長約 590 公尺，室內不用淋雨。午餐選地下街餐廳即可，兩人預算大約 ¥2,000–3,000。時間比較鬆，可以走得慢一點，約 13:15 再坐地鐵回博多。",
+        "note": "今天沒有排遠的行程，改在天神躲雨、吃午餐。博多搭機場線到天神只要兩站、約 5–6 分，出站就連著天神地下街。天神地下街官方：商店 10:00–20:00、餐廳 10:00–21:00，部分店不同；休館為 1 月 1 日及 2 月、8 月各 1 日，今天星期二有開。全長約 590 公尺，室內不用淋雨。午餐選地下街餐廳即可，兩人預算大約 ¥2,000–3,000。附近百貨的地下食品街（デパ地下）或超市可以先看あまおう（甘王草莓，福岡自己的品種，12 月正開始當季）。想坐下來可點草莓聖代，或買草莓大福當點心。生果還是超市通常比觀光店便宜；若現在沒看到合適的，13:30 回博多駅再買即可。時間比較鬆，可以走得慢一點，約 13:15 再坐地鐵回博多。",
         "icon": "bag",
         "flags": [],
         "photo": "images/p-tenchika.jpg",
@@ -1618,20 +1655,32 @@ a { color: var(--blue); }
         "id": "d1208-7",
         "day": "d1208",
         "time": "13:30",
-        "title": "博多駅買伴手禮",
-        "sub": "博多通りもん、明太子；目標 14:30 前離開車站",
-        "note": "JR 博多シティ、デイトス、マイング都有伴手禮店。博多通りもん是常買的菓子，常見規格 12 個約 ¥2,000（商店介紹，以當日標價為準）。明太子可買山形屋或ふくや等；鮮魚明太子要冷藏，搭機前看航空規定，或改買可常溫的罐頭（例如ふくや「めんツナかんかん」常見約數百日圓）。天神地下街也有ふくや，若在天神已買好，這裡取行李即可。買完取行李，前往機場。",
+        "title": "博多駅買伴手禮・あまおう",
+        "sub": "明太子、通りもん，以及當季あまおう；目標 14:30 前離開",
+        "note": "JR 博多シティ、デイトス、マイング都有伴手禮店。也可以順便買當季水果：あまおう（甘王）是福岡縣自己的草莓品種，12 月正開始上市。建議到超市或百貨地下食品街（デパ地下）買，通常比觀光伴手禮店便宜。博多駅可看マイング裡的博多ステーションフード、巴士總站地下的レガネット，或博多阪急地下食品街；天神的超市或デパ地下也可以，午餐時若已買就不必再找。想吃現成的，可買草莓大福，或在咖啡店點あまおう聖代。12 月蜜柑也好吃，超市常有，可以一起看。博多通りもん是常買的菓子，常見規格 12 個約 ¥2,000（商店介紹，以當日標價為準）。明太子可買山形屋或ふくや等；鮮魚明太子要冷藏，搭機前看航空規定，或改買可常溫的罐頭（例如ふくや「めんツナかんかん」常見約數百日圓）。天神地下街也有ふくや，若在天神已買好，這裡取行李即可。買完取行李，前往機場。",
         "icon": "cart",
         "flags": [
-          "伴手禮價格以店內為準"
+          "伴手禮與水果價格以店內為準"
         ],
-        "photo": "images/p-hakata.jpg",
+        "photo": "images/p-amaou.jpg",
         "actions": [
           {
             "cls": "map",
             "href": "https://www.google.com/maps/search/?api=1&query=JR%E5%8D%9A%E5%A4%9A%E9%A7%85%20JR%20Hakata%20City",
             "label": "博多駅／JR博多シティ",
             "photo": "images/p-hakata.jpg"
+          },
+          {
+            "cls": "map",
+            "href": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%83%BC%E3%83%89%20%E3%83%9E%E3%82%A4%E3%83%B3%E3%82%B0",
+            "label": "博多ステーションフード（マイング超市）",
+            "photo": "images/p-amaou.jpg"
+          },
+          {
+            "cls": "map",
+            "href": "https://www.google.com/maps/search/?api=1&query=%E3%83%AC%E3%82%AC%E3%83%8D%E3%83%83%E3%83%88%20%E5%8D%9A%E5%A4%9A%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB",
+            "label": "レガネット（巴士總站地下超市）",
+            "photo": "images/p-amaou.jpg"
           },
           {
             "cls": "link",
@@ -1697,8 +1746,8 @@ a { color: var(--blue); }
 (function () {
   const DAYS = window.TRIP_DAYS;
 
-  const MAP_POINTS = [{"id": "airport", "kind": "airport", "day": null, "num": null, "label": "福岡機場國際線 Fukuoka Airport International Terminal", "addr": "福岡市博多区青木739", "lat": 33.585158, "lon": 130.444187, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%E6%97%85%E5%AE%A2%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%20Fukuoka%20Airport%20International%20Terminal%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E9%9D%92%E6%9C%A8739", "photo": "images/p-airport.jpg"}, {"id": "lang", "kind": "hotel", "day": null, "num": null, "label": "THE LANG HOTEL（建議住宿）", "addr": "福岡市博多区博多駅南1-12-11", "lat": 33.584435, "lon": 130.421341, "gmaps": "https://www.google.com/maps/search/?api=1&query=THE%20LANG%20HOTEL%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%8D%971-12-11", "photo": "images/p-lang.jpg"}, {"id": "canal", "kind": "stop", "day": 1, "num": 1, "label": "運河城博多 Canal City Hakata", "addr": "福岡市博多区住吉1-2", "lat": 33.589672, "lon": 130.411141, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A%20Canal%20City%20Hakata%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%BD%8F%E5%90%891-2", "photo": "images/p-canal.jpg"}, {"id": "tenjin", "kind": "stop", "day": 1, "num": 2, "label": "天神", "addr": "福岡市中央区天神（地鐵天神站／西鐵福岡（天神）站）", "lat": 33.590965, "lon": 130.399051, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%9C%B0%E4%B8%8B%E9%89%84%20%E5%A4%A9%E7%A5%9E%E9%A7%85%20Tenjin%20Station%20Fukuoka", "photo": "images/p-tenjin.jpg"}, {"id": "shinshin", "kind": "stop", "day": 1, "num": 3, "label": "Shin Shin 天神本店", "addr": "福岡市中央区天神3-2-19", "lat": 33.592766, "lon": 130.396851, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20ShinShin%20%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E3-2-19", "photo": "images/p-ramen.jpg"}, {"id": "ichiran", "kind": "stop", "day": 1, "num": 4, "label": "一蘭本社總本店", "addr": "福岡市博多区中洲5-3-2", "lat": 33.593231, "lon": 130.404648, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD%E6%9C%AC%E7%A4%BE%E7%B7%8F%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B25-3-2", "photo": "images/p-ichiran.jpg"}, {"id": "yatai", "kind": "stop", "day": 1, "num": 5, "label": "中洲屋台", "addr": "福岡市博多区中洲一丁目（那珂川沿岸）", "lat": 33.590271, "lon": 130.408448, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%B2%E5%B1%8B%E5%8F%B0%20%E4%B8%AD%E6%B4%B2%E4%B8%80%E4%B8%81%E7%9B%AE%20%E5%B1%8B%E5%8F%B0%E8%A1%97%20Nakasu%20yatai%20Fukuoka", "photo": "images/p-yatai.jpg"}, {"id": "kushida", "kind": "stop", "day": 2, "num": 1, "label": "櫛田神社", "addr": "福岡市博多区上川端町1-41", "lat": 33.593357, "lon": 130.411011, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%8A%E5%B7%9D%E7%AB%AF%E7%94%BA1-41", "photo": "images/p-kushida.jpg"}, {"id": "kawabata", "kind": "stop", "day": 2, "num": 2, "label": "川端商店街", "addr": "福岡市博多区上川端町（櫛田神社西側，有頂商店街）", "lat": 33.5935, "lon": 130.4092, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E7%AB%AF%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97%20%E5%8D%9A%E5%A4%9A%E5%B7%9D%E7%AB%AF%E5%95%86%E5%BA%97%E8%A1%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%8A%E5%B7%9D%E7%AB%AF%E7%94%BA", "photo": "images/p-kawabata.jpg"}, {"id": "tochoji", "kind": "stop", "day": 2, "num": 3, "label": "東長寺・福岡大佛", "addr": "福岡市博多区御供所町2-4", "lat": 33.595232, "lon": 130.413869, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E9%95%B7%E5%AF%BA%20%E7%A6%8F%E5%B2%A1%E5%A4%A7%E4%BB%8F%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%BE%A1%E4%BE%9B%E6%89%80%E7%94%BA2-4", "photo": "images/p-tochoji.jpg"}, {"id": "tenchika", "kind": "stop", "day": 2, "num": 4, "label": "天神地下街", "addr": "福岡市中央区天神2丁目地下", "lat": 33.589644, "lon": 130.399704, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9E%E5%9C%B0%E4%B8%8B%E8%A1%97%20Tenjin%20Chikagai%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E2%E4%B8%81%E7%9B%AE", "photo": "images/p-tenchika.jpg"}, {"id": "hakata", "kind": "stop", "day": 2, "num": 5, "label": "博多駅（早餐／置物／伴手禮）", "addr": "福岡市博多区博多駅中央街", "lat": 33.590041, "lon": 130.419903, "gmaps": "https://www.google.com/maps/search/?api=1&query=JR%E5%8D%9A%E5%A4%9A%E9%A7%85%20JR%20Hakata%20City", "photo": "images/p-hakata.jpg"}];
-  const MAP_ROUTE1 = ["airport", "lang", "canal", "tenjin", "shinshin", "ichiran", "yatai"];
+  const MAP_POINTS = [{"id": "airport", "kind": "airport", "day": null, "num": null, "label": "福岡機場國際線 Fukuoka Airport International Terminal", "addr": "福岡市博多区青木739", "lat": 33.585158, "lon": 130.444187, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%E6%97%85%E5%AE%A2%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%20Fukuoka%20Airport%20International%20Terminal%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E9%9D%92%E6%9C%A8739", "photo": "images/p-airport.jpg"}, {"id": "lang", "kind": "hotel", "day": null, "num": null, "label": "THE LANG HOTEL（建議住宿）", "addr": "福岡市博多区博多駅南1-12-11", "lat": 33.584435, "lon": 130.421341, "gmaps": "https://www.google.com/maps/search/?api=1&query=THE%20LANG%20HOTEL%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%8D%971-12-11", "photo": "images/p-lang.jpg"}, {"id": "canal", "kind": "stop", "day": 1, "num": 1, "label": "運河城博多 Canal City Hakata", "addr": "福岡市博多区住吉1-2", "lat": 33.589672, "lon": 130.411141, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%AB%E3%82%B7%E3%83%86%E3%82%A3%E5%8D%9A%E5%A4%9A%20Canal%20City%20Hakata%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%BD%8F%E5%90%891-2", "photo": "images/p-canal.jpg"}, {"id": "tenjin", "kind": "stop", "day": 1, "num": 2, "label": "天神", "addr": "福岡市中央区天神（地鐵天神站／西鐵福岡（天神）站）", "lat": 33.590965, "lon": 130.399051, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%9C%B0%E4%B8%8B%E9%89%84%20%E5%A4%A9%E7%A5%9E%E9%A7%85%20Tenjin%20Station%20Fukuoka", "photo": "images/p-tenjin.jpg"}, {"id": "shinshin", "kind": "stop", "day": 1, "num": 3, "label": "Shin Shin 天神本店", "addr": "福岡市中央区天神3-2-19", "lat": 33.592766, "lon": 130.396851, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20ShinShin%20%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E3-2-19", "photo": "images/p-ramen.jpg"}, {"id": "ichiran", "kind": "stop", "day": 1, "num": 4, "label": "一蘭本社總本店", "addr": "福岡市博多区中洲5-3-2", "lat": 33.593231, "lon": 130.404648, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD%E6%9C%AC%E7%A4%BE%E7%B7%8F%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%AD%E6%B4%B25-3-2", "photo": "images/p-ichiran.jpg"}, {"id": "yatai", "kind": "stop", "day": 1, "num": 5, "label": "中洲屋台", "addr": "福岡市博多区中洲一丁目（那珂川沿岸）", "lat": 33.590271, "lon": 130.408448, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%B2%E5%B1%8B%E5%8F%B0%20%E4%B8%AD%E6%B4%B2%E4%B8%80%E4%B8%81%E7%9B%AE%20%E5%B1%8B%E5%8F%B0%E8%A1%97%20Nakasu%20yatai%20Fukuoka", "photo": "images/p-yatai.jpg"}, {"id": "cruise", "kind": "stop", "day": 1, "num": 6, "label": "中洲クルーズ（自選）", "addr": "福岡市中央区西中洲6-6 福博であい橋", "lat": 33.592167, "lon": 130.405111, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%8D%9A%E3%81%A7%E3%81%82%E3%81%84%E6%A9%8B%20%E8%A5%BF%E4%B8%AD%E6%B4%B26-6%20%E4%B8%AD%E6%B4%B2%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA", "photo": "images/p-cruise.jpg"}, {"id": "kushida", "kind": "stop", "day": 2, "num": 1, "label": "櫛田神社", "addr": "福岡市博多区上川端町1-41", "lat": 33.593357, "lon": 130.411011, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E6%AB%9B%E7%94%B0%E7%A5%9E%E7%A4%BE%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%8A%E5%B7%9D%E7%AB%AF%E7%94%BA1-41", "photo": "images/p-kushida.jpg"}, {"id": "kawabata", "kind": "stop", "day": 2, "num": 2, "label": "川端商店街", "addr": "福岡市博多区上川端町（櫛田神社西側，有頂商店街）", "lat": 33.5935, "lon": 130.4092, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E7%AB%AF%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97%20%E5%8D%9A%E5%A4%9A%E5%B7%9D%E7%AB%AF%E5%95%86%E5%BA%97%E8%A1%97%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%8A%E5%B7%9D%E7%AB%AF%E7%94%BA", "photo": "images/p-kawabata.jpg"}, {"id": "tochoji", "kind": "stop", "day": 2, "num": 3, "label": "東長寺・福岡大佛", "addr": "福岡市博多区御供所町2-4", "lat": 33.595232, "lon": 130.413869, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E9%95%B7%E5%AF%BA%20%E7%A6%8F%E5%B2%A1%E5%A4%A7%E4%BB%8F%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%BE%A1%E4%BE%9B%E6%89%80%E7%94%BA2-4", "photo": "images/p-tochoji.jpg"}, {"id": "tenchika", "kind": "stop", "day": 2, "num": 4, "label": "天神地下街", "addr": "福岡市中央区天神2丁目地下", "lat": 33.589644, "lon": 130.399704, "gmaps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9E%E5%9C%B0%E4%B8%8B%E8%A1%97%20Tenjin%20Chikagai%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E2%E4%B8%81%E7%9B%AE", "photo": "images/p-tenchika.jpg"}, {"id": "hakata", "kind": "stop", "day": 2, "num": 5, "label": "博多駅（早餐／置物／伴手禮）", "addr": "福岡市博多区博多駅中央街", "lat": 33.590041, "lon": 130.419903, "gmaps": "https://www.google.com/maps/search/?api=1&query=JR%E5%8D%9A%E5%A4%9A%E9%A7%85%20JR%20Hakata%20City", "photo": "images/p-hakata.jpg"}];
+  const MAP_ROUTE1 = ["airport", "lang", "canal", "tenjin", "shinshin", "ichiran", "cruise", "yatai"];
   const MAP_ROUTE2 = ["lang", "hakata", "kushida", "kawabata", "tochoji", "tenchika", "hakata", "airport"];
   const LS_CHECK = "fukuoka-trip-2026-checklist";
   const LS_FAV = "fukuoka-trip-2026-favs";
@@ -1824,6 +1873,18 @@ a { color: var(--blue); }
     "artist": "Hirho",
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File%3AKushida_Shrine_the_Kushida_hall_and_the_office_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20231204.jpg"
+  },
+  {
+    "caption": "p-amaou.jpg　File:博多あまおう 2個セット (2309459695).jpg",
+    "artist": "CoCreatr",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A%E5%8D%9A%E5%A4%9A%E3%81%82%E3%81%BE%E3%81%8A%E3%81%86_2%E5%80%8B%E3%82%BB%E3%83%83%E3%83%88_%282309459695%29.jpg"
+  },
+  {
+    "caption": "p-cruise.jpg　File:Fukuoka Water Bus the Naka River near Tenjin Central Park Fukuoka 20231123 174846.jpg",
+    "artist": "Hirho",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3AFukuoka_Water_Bus_the_Naka_River_near_Tenjin_Central_Park_Fukuoka_20231123_174846.jpg"
   }
 ];
 
@@ -1849,7 +1910,8 @@ a { color: var(--blue); }
     back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 19l-7-7 7-7"/></svg>',
     more: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18" cy="12" r="1.7"/></svg>',
     chev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
-    pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+    boat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18c.7.6 1.4 1 2.8 1 2.4 0 2.4-2 4.8-2 1.4 0 2.1.4 2.8 1 .7.6 1.4 1 2.8 1 2.4 0 2.4-2 4.8-2 1.4 0 2.1.4 2.8 1"/><path d="M4 16 6 9h12l2 7"/><path d="M12 9V5"/><path d="M9 5h6"/></svg>',
+        pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
     trash: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V5h6v2M6 7l1 14h10l1-14"/></svg>'
   };
 
@@ -2175,13 +2237,17 @@ a { color: var(--blue); }
     html += '<p class="lede">THE LANG 官方：https://bead-hotels.com/lang/　Vista 官方：https://fukuoka-nakasukawabata.hotel-vista.jp/　Booking.com 搜尋請用 2026/12/07–12/08、2 位成人。房價會變，下訂前以結帳頁為準。</p>';
 
     html += "<h2>費用怎麼算</h2>";
-    html += '<p class="lede">2 人合計約 NT$24,300–26,100，差在住宿最終價、晚餐是拉麵還是屋台、以及要不要買伴手禮。機票 US$600 × 33.07 ≒ NT$19,842。住宿以 THE LANG 約 NT$1,846–1,997，再加住宿稅約 NT$83。餐食估算約 NT$2,000–3,200（拉麵、博多駅早餐、天神午餐與機場小食；若屋台有開並喝酒會往上走）。交通估算約 NT$500–1,000（機場地鐵來回、博多到天神兩站、置物櫃）。第二天都在博多、中洲、天神走路或一兩站地鐵可到。伴手禮另計。匯率見行程總覽的費用卡片。標了「估算」或「未查證」的項目，到店以實際為準。</p>';
+    html += '<p class="lede">2 人合計約 NT$24,300–26,100（未含自選遊船），差在住宿最終價、晚餐是拉麵還是屋台、以及要不要買伴手禮。機票 US$600 × 33.07 ≒ NT$19,842。住宿以 THE LANG 約 NT$1,846–1,997，再加住宿稅約 NT$83。餐食估算約 NT$2,000–3,200（拉麵、博多駅早餐、天神午餐與機場小食；若屋台有開並喝酒會往上走）。交通估算約 NT$500–1,000（機場地鐵來回、博多到天神兩站、置物櫃）。中洲クルーズ為自選，兩人 ¥3,000（約 NT$624）；若要搭，合計約 NT$24,900–26,700。第二天都在博多、中洲、天神走路或一兩站地鐵可到。伴手禮與あまおう另計。匯率見行程總覽的費用卡片。標了「估算」或「未查證」的項目，到店以實際為準。</p>';
 
     html += "<h2>入境與證件</h2>";
     html += '<p class="lede">台灣人持中華民國護照赴日免簽證，一般可停留最多 90 天，實際天數以入境官員為準。出發前請到 Visit Japan Web（https://www.vjw.digital.go.jp/）填入境與海關，保存 QR code。航空公司對護照效期的要求可能不同，出發前請再看訂位頁或航空公司說明。入境可能會看回程機票。</p>';
 
     html += "<h2>天氣與穿衣</h2>";
-    html += '<p class="lede">這不是很冷的冬天。12/07（福岡時間）：高約 22°C、低約 17°C，下雨，降雨機率約 97%，預估雨量約 8.3 mm。12/08：高約 21°C、低約 15°C，毛毛雨，降雨機率約 88%，預估雨量約 2.7 mm。來源：天氣預報工具，2026/12/07 查詢。短袖加薄外套就夠，一定要帶摺疊傘或薄雨衣。中洲屋台碰到這種雨常常不開，晚餐先排一蘭或 Shin Shin。第二天的櫛田神社與東長寺部分在戶外，帶傘；大佛殿與天神地下街都在室內，適合避雨。</p>';
+    html += '<p class="lede">這不是很冷的冬天。12/07（福岡時間）：高約 22°C、低約 17°C，下雨，降雨機率約 97%，預估雨量約 8.3 mm。12/08：高約 21°C、低約 15°C，毛毛雨，降雨機率約 88%，預估雨量約 2.7 mm。來源：天氣預報工具，2026/12/07 查詢。短袖加薄外套或防風外套就夠，一定要帶摺疊傘或薄雨衣。中洲屋台碰到這種雨常常不開，晚餐先排一蘭或 Shin Shin。自選的中洲クルーズ在非警報級的雨通常仍開，但景色會比較弱，下很大就不要搭。第二天的櫛田神社與東長寺部分在戶外，帶傘；大佛殿與天神地下街都在室內，適合避雨。</p>';
+    html += '<div class="info-card outfit-card"><p>下面是 12/7 的雙人穿搭參考（圖上寫 18–23°C，多雲午後有雨、風勢較強；實際預報接近這個區間，並確定會下雨）。四組都是薄外套或風衣加長褲，並帶傘。點圖可放大。</p>' +
+      '<button type="button" class="outfit-shot" data-outfit-zoom aria-label="放大穿搭參考">' +
+      '<img src="images/outfit.jpg" alt="福岡 12/7 穿搭參考：四組情侶搭配，氣溫 18–23°C，多雲午後有雨、風勢較強。由左到右為都會休閒、日系簡約、機能運動、約會質感，皆帶傘與薄外套或風衣。" width="1600" height="900"></button>' +
+      '<p class="outfit-cap">穿搭參考：都會休閒、日系簡約、機能運動、約會質感；請帶傘與薄外套</p></div>';
 
     html += "<h2>貨幣與付款</h2>";
     html += '<p class="lede">貨幣是日圓。運河城、一蘭與多數連鎖店可刷卡，一蘭售票機也收交通系 IC、支付寶與微信支付。屋台與部分小店可能只收現金，請準備一些日圓現金。運河城中心步行街 B1F 有七銀行 ATM，外國卡通常可提領。台灣悠遊卡、一卡通在福岡不能用。</p>';
@@ -2201,8 +2267,21 @@ a { color: var(--blue); }
       ["川端商店街", "櫛田神社旁有頂商店街，可當避雨通道。各店時間不同。"],
       ["天神地下街", "官方：商店 10:00–20:00，餐廳 10:00–21:00，部分店不同。休館為元旦及 2 月、8 月各 1 日；星期二有開。"],
       ["大福うどん（博多1番街）", "官方：日～四 07:00–21:30。博多1番街早餐頁寫朝定食約 07:00–10:30。星期二有開。"],
-      ["THE LANG", "入住 15:00、退房 10:00，最晚入住 22:00。"]
+      ["THE LANG", "入住 15:00、退房 10:00，最晚入住 22:00。"],
+      ["中洲クルーズ", "官方：約 30 分。冬季夜間 19:00、19:30、20:00、20:30、21:00、21:30；白天自 11:00 起也有班。出發前 15 分到福博であい橋報到。大人 ¥1,500。非警報級的雨通常仍開，請自備雨具。"]
     ]);
+
+
+    html += "<h2>當季水果與伴手禮</h2>";
+    html += '<p class="lede">あまおう（甘王）是福岡縣自己的草莓品種，12 月正開始當季，適合當點心或帶回家。請到<strong>超市或百貨地下食品街（デパ地下）</strong>買，通常比觀光伴手禮店便宜。博多駅可看マイング的博多ステーションフード、巴士總站地下的レガネット，或博多阪急地下食品街；天神的超市或デパ地下也可以。想吃現成的，可買草莓大福，或點あまおう聖代。12 月蜜柑也好吃，超市常有，可以一起看。其他常買的伴手禮是博多通りもんと明太子（鮮魚明太子要冷藏，搭機前看航空規定，或改買可常溫的罐頭）。價格以店內為準，未列入費用合計。</p>';
+
+    html += "<h2>即時攝影機</h2>";
+    html += '<p class="lede">出發前或晚上若想先看中洲、天神現在的天氣與人潮，可以打開這些即時畫面。夜間與雨天畫面會比較暗。</p>';
+    html += '<div class="actions">'
+      + '<a class="link" href="https://mainichi.jp/fukuoka/livecamera/" target="_blank" rel="noopener">中洲往天神（毎日新聞）</a>'
+      + '<a class="link" href="https://log-fukuoka.jp/fukuoka-tenjin-intersection-live-cam/" target="_blank" rel="noopener">天神一丁目（Log Fukuoka）</a>'
+      + '<a class="link" href="https://tamatabi.world/ja/live/fukuoka/nakasu-toward-tenjin/" target="_blank" rel="noopener">中洲往天神（YouTube 版）</a>'
+      + '</div>';
 
     html += "<h2>出發前清單</h2>";
     html += '<div class="check" id="checklist"></div>';
